@@ -7,9 +7,7 @@ Thumbs.db
 .idea/
 *.swp
 
-# Local drafts and data (do not publish manuscripts or raw data by accident)
+# Local files (do not publish by accident)
 *.docx
 *.pdf
 *.xlsx
-drafts/
-data/
