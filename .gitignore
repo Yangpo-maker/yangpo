@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local drafts and data (do not publish manuscripts or raw data by accident)
+*.docx
+*.pdf
+*.xlsx
+drafts/
+data/
